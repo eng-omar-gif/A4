@@ -27,8 +27,7 @@ namespace A4
             Book book1 = new Book();
 
             // Console.WriteLine(book1.password);
-            // Compilation Error: password is private
-            // and can only be accessed inside the Book class.
+            // Compilation Error because password is private.
 
 
             // Q2
@@ -59,7 +58,7 @@ namespace A4
             Console.WriteLine((int)Genre.Science);
 
 
-            // Q6
+            // Q6: Casting an integer to an enum returns the member with that underlying value.
             int genreNumber = 1;
 
             Genre genre1 = (Genre)genreNumber;
@@ -73,7 +72,7 @@ namespace A4
             Console.WriteLine(genre2.ToString());
 
 
-            // Q8
+            // Q8: Enum.Parse() converts a valid string into an enum value.
             string genreText1 = "Science";
 
             Genre genre3 = (Genre)Enum.Parse(typeof(Genre), genreText1);
@@ -81,7 +80,7 @@ namespace A4
             Console.WriteLine(genre3);
 
 
-            // Q9
+            // Q9: Enum.TryParse() attempts conversion without throwing an exception if it fails.
             string genreText2 = "Mystery";
 
             if (Enum.TryParse(genreText2, out Genre genre4))
