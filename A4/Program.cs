@@ -34,6 +34,8 @@ namespace A4
             Book book2 = new Book();
 
             Console.WriteLine(book2.copiesInStock);
+            // Compiles successfully because internal members
+            // can be accessed from any class in the same assembly.
 
 
             // Q3
